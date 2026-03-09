@@ -1,1 +1,3 @@
+pandas
 google-play-scraper
+psycopg2-binary
