@@ -24,3 +24,12 @@ To obtain the data:
 - ~64 unique phrases were duplicated (common in reviews)
 - Output: cleaned_reviews.csv (columns: review, rating, date, bank, source)
 - Data files ignored in Git (.gitignore)
+
+## Task 2 - Sentiment and Thematic Analysis (In Progress)
+
+- Used VADER for sentiment (rule-based, good for reviews)
+- Results on 1175 reviews:
+  - Positive: 49.4% | Neutral: 32.3% | Negative: 18.2%
+  - Average compound score: Dashen 0.268 > CBE 0.227 > BOA 0.065
+- Output file: analyzed_reviews.csv (added sentiment_label & sentiment_score)
+- Next: Keyword extraction & theme grouping
